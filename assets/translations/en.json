@@ -1,0 +1,39 @@
+{
+  "app": {"title": "Notices"},
+  "mark_all_read": "Mark all read",
+  "new": "New",
+  "attachment": "Attachment",
+  "retry": "Retry",
+  "undo": "Undo",
+  "lang_switch": "বাং",
+  "settings": {"title": "Settings", "language": "Language"},
+  "theme": {"to_light": "Switch to light theme", "to_dark": "Switch to dark theme"},
+  "swipe": {"read": "Mark as read", "unread": "Mark as unread"},
+  "filter": {"all": "All", "unread": "Unread"},
+  "category": {"exams": "Exams", "classes": "Classes", "general": "General"},
+  "a11y": {"unread_count": "{} unread notices", "unread": "Unread", "read": "Read"},
+  "time": {"now": "Just now", "minutes": "{} min ago", "hours": "{} h ago", "yesterday": "Yesterday", "days": "{} d ago"},
+  "state": {
+    "empty_title": "No notices yet",
+    "empty_body": "New notices from your school show up here",
+    "error_title": "Couldn't load notices",
+    "error_body": "Check your connection and try again.",
+    "caught_up_title": "You're all caught up",
+    "caught_up_body": "Nothing new right now. Enjoy the rest of your day.",
+    "filter_empty_title": "Nothing here",
+    "filter_empty_body": "No notices match this filter."
+  },
+  "snackbar": {
+    "mark_failed": "Couldn't mark as read",
+    "marked_read": "Marked as read",
+    "marked_unread": "Marked as unread",
+    "marked_all": "All notices marked as read",
+    "refresh_failed": "Couldn't refresh. Showing your last notices."
+  },
+  "debug": {
+    "title": "Debug switches",
+    "fail_load": "Fail next load (and reload)",
+    "fail_save": "Fail next save",
+    "armed": "Armed for the next call"
+  }
+}
