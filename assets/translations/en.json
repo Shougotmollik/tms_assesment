@@ -28,8 +28,7 @@
     "to_dark": "Switch to dark theme"
   },
   "swipe": {
-    "read": "Mark read",
-    "unread": "Mark unread"
+    "delete": "Remove"
   },
   "filter": {
     "all": "All",
@@ -66,6 +65,7 @@
     "mark_failed": "Couldn't mark as read",
     "marked_read": "Marked as read",
     "marked_unread": "Marked as unread",
+    "removed": "Notice removed",
     "marked_all": "All notices marked as read",
     "refresh_failed": "Couldn't refresh. Showing your last notices."
   },

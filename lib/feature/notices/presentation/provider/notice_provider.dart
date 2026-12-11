@@ -183,26 +183,35 @@ class Notices extends _$Notices {
     }
   }
 
-  // swipe + undo
-  Future<void> swipeSetRead(String id, bool read) async {
+  // swipe to remove + undo
+  void removeNotice(String id) {
     final s = state.valueOrNull;
-    if (s == null || s.pendingIds.contains(id)) return;
+    if (s == null) return;
 
-    final notice = _find(s, id);
-    if (notice == null || notice.isRead == read) return;
+    final index = s.notices.indexWhere((n) => n.id == id);
+    if (index == -1) return;
 
-    // Start saving, but show Undo right away. The action waits for the save,
-    // so it never races it.
-    final save = setRead(id, read);
+    final removed = s.notices[index];
+    _update((s) => s.copyWith(
+          notices: [...s.notices]..removeAt(index),
+          expandedId: s.expandedId == id ? null : s.expandedId,
+        ));
+
     _emit(
-      read ? 'snackbar.marked_read' : 'snackbar.marked_unread',
+      'snackbar.removed',
       actionLabelKey: 'undo',
-      action: () async {
-        if (!await save) return;
-        await setRead(id, !read);
-      },
+      action: () async => _restoreNotice(removed, index),
     );
-    await save;
+  }
+
+  // put a swiped-away notice back where it was
+  void _restoreNotice(Notice notice, int index) {
+    final s = state.valueOrNull;
+    if (s == null || _find(s, notice.id) != null) return;
+
+    final notices = [...s.notices];
+    notices.insert(index.clamp(0, notices.length), notice);
+    _update((s) => s.copyWith(notices: notices));
   }
 
   // mark all read
@@ -219,7 +228,6 @@ class Notices extends _$Notices {
         ));
     final save = _repo.markAllRead();
 
-    // Undo appears immediately. It waits for the save and does nothing when the
     // save fails, because Retry below takes over that case.
     _emit(
       'snackbar.marked_all',

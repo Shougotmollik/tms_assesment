@@ -124,26 +124,21 @@ class NoticeView extends ConsumerWidget {
     required NoticesState state,
     required Notice notice,
   }) {
-    final unread = !notice.isRead;
-
-    // card springs back
     return Dismissible(
       key: ValueKey('swipe_${notice.id}'),
-      direction:
-          unread ? DismissDirection.startToEnd : DismissDirection.endToStart,
-      confirmDismiss: (_) async {
-        await controller.swipeSetRead(notice.id, unread);
-        return false;
-      },
+      direction: DismissDirection.horizontal,
+      onDismissed: (_) => controller.removeNotice(notice.id),
       background: _buildSwipeAction(
         context,
-        alignment: unread
-            ? AlignmentDirectional.centerStart
-            : AlignmentDirectional.centerEnd,
-        icon: unread
-            ? Icons.mark_email_read_outlined
-            : Icons.mark_email_unread_outlined,
-        label: unread ? 'swipe.read'.tr() : 'swipe.unread'.tr(),
+        alignment: AlignmentDirectional.centerStart,
+        icon: Icons.delete_outline_rounded,
+        label: 'swipe.delete'.tr(),
+      ),
+      secondaryBackground: _buildSwipeAction(
+        context,
+        alignment: AlignmentDirectional.centerEnd,
+        icon: Icons.delete_outline_rounded,
+        label: 'swipe.delete'.tr(),
       ),
       child: NoticeCard(
         key: ValueKey(notice.id),
@@ -162,22 +157,23 @@ class NoticeView extends ConsumerWidget {
     required String label,
   }) {
     final t = context.tokens;
+    final cs = Theme.of(context).colorScheme;
     return Container(
       alignment: alignment,
       padding: EdgeInsets.symmetric(horizontal: t.md.w),
       decoration: BoxDecoration(
-        color: t.solidAccent,
+        color: cs.error,
         borderRadius: BorderRadius.circular(t.radius.r),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(icon, color: t.onSolidAccent, size: 24.sp),
+          Icon(icon, color: cs.onError, size: 24.sp),
           SizedBox(width: t.sm.w),
           Text(
             label,
             style: Theme.of(context).textTheme.labelLarge?.copyWith(
-                  color: t.onSolidAccent,
+                  color: cs.onError,
                   fontWeight: FontWeight.w700,
                   fontSize: 14.sp,
                 ),
