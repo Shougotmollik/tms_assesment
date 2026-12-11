@@ -7,6 +7,12 @@
   "attachment": "Attachment",
   "retry": "Retry",
   "undo": "Undo",
+  "detail": {
+    "title": "Notice details",
+    "not_found_title": "Notice not found",
+    "not_found_body": "It may have been removed. Go back to the list.",
+    "back": "Back to notices"
+  },
   "lang_switch": "বাং",
   "settings": {
     "title": "Settings",

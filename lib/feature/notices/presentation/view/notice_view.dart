@@ -2,6 +2,7 @@ import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:go_router/go_router.dart';
 import 'package:ten_ms_assessment/core/theme/app_theme.dart';
 import 'package:ten_ms_assessment/core/widgets/state_view.dart';
 import 'package:ten_ms_assessment/feature/notices/domain/model/notice.dart';
@@ -111,7 +112,6 @@ class NoticeView extends ConsumerWidget {
         itemBuilder: (_, i) => _buildNoticeItem(
           context: context,
           controller: controller,
-          state: state,
           notice: items[i],
         ),
       ),
@@ -121,7 +121,6 @@ class NoticeView extends ConsumerWidget {
   Widget _buildNoticeItem({
     required BuildContext context,
     required Notices controller,
-    required NoticesState state,
     required Notice notice,
   }) {
     return Dismissible(
@@ -143,8 +142,7 @@ class NoticeView extends ConsumerWidget {
       child: NoticeCard(
         key: ValueKey(notice.id),
         notice: notice,
-        expanded: state.expandedId == notice.id,
-        onTap: () => controller.toggleOpen(notice.id),
+        onTap: () => context.push('/notice/${notice.id}'),
       ),
     );
   }

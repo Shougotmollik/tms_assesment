@@ -3,18 +3,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:ten_ms_assessment/core/theme/app_theme.dart';
 import 'package:ten_ms_assessment/feature/notices/domain/model/notice.dart';
+import 'package:ten_ms_assessment/feature/notices/presentation/utils/category_icon.dart';
 import 'package:ten_ms_assessment/feature/notices/presentation/utils/relative_time.dart';
 
 class NoticeCard extends StatelessWidget {
   const NoticeCard({
     super.key,
     required this.notice,
-    required this.expanded,
     required this.onTap,
   });
 
   final Notice notice;
-  final bool expanded;
   final VoidCallback onTap;
 
   @override
@@ -30,7 +29,7 @@ class NoticeCard extends StatelessWidget {
         unread ? cs.onSurfaceVariant : cs.onSurface.withValues(alpha: 0.68);
 
     return Semantics(
-      expanded: expanded,
+      button: true,
       child: Material(
         color: unread ? t.unreadSurface : t.readSurface,
         clipBehavior: Clip.antiAlias,
@@ -91,7 +90,6 @@ class NoticeCard extends StatelessWidget {
                                       fontSize: 12.sp,
                                     ),
                           ),
-                          _buildExpanded(context, lang),
                         ],
                       ),
                     ),
@@ -139,14 +137,10 @@ class NoticeCard extends StatelessWidget {
           _NewPill(),
         ],
         SizedBox(width: 2.w),
-        AnimatedRotation(
-          turns: expanded ? 0.25 : 0,
-          duration: const Duration(milliseconds: 200),
-          child: Icon(
-            Icons.chevron_right_rounded,
-            color: metaColor.withValues(alpha: 0.55),
-            size: 18.sp,
-          ),
+        Icon(
+          Icons.chevron_right_rounded,
+          color: metaColor.withValues(alpha: 0.55),
+          size: 18.sp,
         ),
       ],
     );
@@ -169,73 +163,9 @@ class NoticeCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(12.r),
       ),
       child: Icon(
-        _iconFor(notice.category),
+        categoryIcon(notice.category),
         color: icon,
         size: 22.sp,
-      ),
-    );
-  }
-
-  Widget _buildExpanded(BuildContext context, String lang) {
-    final theme = Theme.of(context);
-    final cs = theme.colorScheme;
-
-    return AnimatedSize(
-      duration: const Duration(milliseconds: 220),
-      curve: Curves.easeOut,
-      alignment: Alignment.topLeft,
-      child: expanded
-          ? Padding(
-              padding: EdgeInsets.only(top: 10.h),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  SizedBox(
-                    width: double.infinity,
-                    child: Text(
-                      notice.body(lang),
-                      style: theme.textTheme.bodyMedium?.copyWith(
-                        color: cs.onSurface.withValues(alpha: 0.85),
-                        height: 1.5,
-                        fontSize: 13.5.sp,
-                      ),
-                    ),
-                  ),
-                  if (notice.link != null) _buildAttachment(context),
-                ],
-              ),
-            )
-          : const SizedBox(width: double.infinity),
-    );
-  }
-
-  Widget _buildAttachment(BuildContext context) {
-    final t = context.tokens;
-    final theme = Theme.of(context);
-
-    return Padding(
-      padding: EdgeInsets.only(top: 10.h),
-      child: Container(
-        padding: EdgeInsets.symmetric(horizontal: 12.w, vertical: 7.h),
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(99.r),
-          border: Border.all(color: t.border),
-        ),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Icon(Icons.attach_file_rounded, size: 16.sp, color: t.primaryText),
-            SizedBox(width: 6.w),
-            Text(
-              'attachment'.tr(),
-              style: theme.textTheme.labelLarge?.copyWith(
-                color: t.primaryText,
-                fontWeight: FontWeight.w600,
-                fontSize: 12.5.sp,
-              ),
-            ),
-          ],
-        ),
       ),
     );
   }
@@ -270,9 +200,3 @@ class _NewPill extends StatelessWidget {
     );
   }
 }
-
-IconData _iconFor(NoticeCategory c) => switch (c) {
-      NoticeCategory.exams => Icons.school_outlined,
-      NoticeCategory.classes => Icons.article_outlined,
-      NoticeCategory.general => Icons.campaign_outlined,
-    };
