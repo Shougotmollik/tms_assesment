@@ -1,18 +1,57 @@
 {
-  "app": {"title": "Notices"},
+  "app": {
+    "title": "Notices"
+  },
   "mark_all_read": "Mark all read",
   "new": "New",
   "attachment": "Attachment",
   "retry": "Retry",
   "undo": "Undo",
   "lang_switch": "বাং",
-  "settings": {"title": "Settings", "language": "Language"},
-  "theme": {"to_light": "Switch to light theme", "to_dark": "Switch to dark theme"},
-  "swipe": {"read": "Mark as read", "unread": "Mark as unread"},
-  "filter": {"all": "All", "unread": "Unread"},
-  "category": {"exams": "Exams", "classes": "Classes", "general": "General"},
-  "a11y": {"unread_count": "{} unread notices", "unread": "Unread", "read": "Read"},
-  "time": {"now": "Just now", "minutes": "{} min ago", "hours": "{} h ago", "yesterday": "Yesterday", "days": "{} d ago"},
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "appearance": "Appearance",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark",
+    "english": "English",
+    "bengali": "বাংলা",
+    "preview": "Preview states",
+    "preview_hint": "Jump straight to a UI state.",
+    "preview_normal": "Normal",
+    "preview_error": "Error",
+    "preview_empty": "Empty"
+  },
+  "theme": {
+    "to_light": "Switch to light theme",
+    "to_dark": "Switch to dark theme"
+  },
+  "swipe": {
+    "read": "Mark read",
+    "unread": "Mark unread"
+  },
+  "filter": {
+    "all": "All",
+    "unread": "Unread"
+  },
+  "category": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "a11y": {
+    "unread_count": "{} unread notices",
+    "unread": "Unread",
+    "read": "Read"
+  },
+  "time": {
+    "now": "Just now",
+    "minutes": "{} min ago",
+    "hours": "{} h ago",
+    "yesterday": "Yesterday",
+    "days": "{} d ago"
+  },
   "state": {
     "empty_title": "No notices yet",
     "empty_body": "New notices from your school show up here",
