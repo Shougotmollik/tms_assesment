@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="ten_ms_assessment"
+        android:label="10MS Notice"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
