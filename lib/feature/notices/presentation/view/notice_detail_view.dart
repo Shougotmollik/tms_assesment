@@ -9,6 +9,7 @@ import 'package:ten_ms_assessment/feature/notices/domain/model/notice.dart';
 import 'package:ten_ms_assessment/feature/notices/presentation/provider/notice_provider.dart';
 import 'package:ten_ms_assessment/feature/notices/presentation/utils/category_icon.dart';
 import 'package:ten_ms_assessment/feature/notices/presentation/utils/relative_time.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 class NoticeDetailView extends ConsumerStatefulWidget {
   const NoticeDetailView({super.key, required this.noticeId});
@@ -156,6 +157,15 @@ class _NoticeDetailViewState extends ConsumerState<NoticeDetailView> {
           if (notice.link != null) ...[
             SizedBox(height: t.lg.h + 4.h),
             _buildAttachment(context, notice.link!),
+            SizedBox(height: t.md.h),
+            SizedBox(
+              width: double.infinity,
+              child: FilledButton.icon(
+                onPressed: () => _openLink(context, notice.link!),
+                icon: Icon(Icons.open_in_new_rounded, size: 18.sp),
+                label: Text('detail.open_link'.tr()),
+              ),
+            ),
           ],
         ],
       ),
@@ -218,7 +228,7 @@ class _NoticeDetailViewState extends ConsumerState<NoticeDetailView> {
               borderRadius: BorderRadius.circular(12.r),
             ),
             child: Icon(
-              Icons.attach_file_rounded,
+              Icons.link_rounded,
               size: 20.sp,
               color: cs.primary,
             ),
@@ -229,7 +239,7 @@ class _NoticeDetailViewState extends ConsumerState<NoticeDetailView> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'attachment'.tr(),
+                  'detail.link_title'.tr(),
                   style: theme.textTheme.labelLarge?.copyWith(
                     fontWeight: FontWeight.w700,
                     fontSize: 13.sp,
@@ -251,6 +261,25 @@ class _NoticeDetailViewState extends ConsumerState<NoticeDetailView> {
         ],
       ),
     );
+  }
+
+  Future<void> _openLink(BuildContext context, String link) async {
+    final uri = Uri.tryParse(link);
+    if (uri == null) return;
+
+    var opened = false;
+    try {
+      opened = await launchUrl(uri, mode: LaunchMode.externalApplication);
+    } on Object {
+      opened = false;
+    }
+    if (opened || !context.mounted) return;
+
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(
+        SnackBar(content: Text('detail.link_failed'.tr())),
+      );
   }
 
   Widget _buildNotFound(BuildContext context) {

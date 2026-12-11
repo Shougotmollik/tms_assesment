@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "Notices"
+    "title": "Notice"
   },
   "mark_all_read": "Mark all read",
   "new": "New",
@@ -11,7 +11,10 @@
     "title": "Notice details",
     "not_found_title": "Notice not found",
     "not_found_body": "It may have been removed. Go back to the list.",
-    "back": "Back to notices"
+    "back": "Back to notices",
+    "link_title": "10 Minute School link",
+    "open_link": "Open on 10 Minute School",
+    "link_failed": "Couldn't open the link"
   },
   "lang_switch": "বাং",
   "settings": {

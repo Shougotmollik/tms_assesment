@@ -1,16 +1,169 @@
 {
   "notices": [
-    {"id":"n_001","category":"classes","title_en":"Class rescheduled","title_bn":"ক্লাসের সময় পরিবর্তন","body_en":"Tomorrow's Math class moves from 4 PM to 5 PM.","body_bn":"আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।","minutes_ago":30,"is_read":false},
-    {"id":"n_002","category":"general","title_en":"Holiday notice","title_bn":"ছুটির বিজ্ঞপ্তি","body_en":"Classes will be off on Monday for the national holiday.","body_bn":"জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।","minutes_ago":4300,"is_read":true},
-    {"id":"n_003","category":"exams","title_en":"Exam reminder","title_bn":"পরীক্ষার অনুস্মারক","body_en":"Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.","body_bn":"মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।","minutes_ago":200,"is_read":false},
-    {"id":"n_004","category":"general","title_en":"App update available","title_bn":"অ্যাপের নতুন সংস্করণ এসেছে","body_en":"Update the app to get the latest fixes and features.","body_bn":"সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।","minutes_ago":5800,"is_read":true},
-    {"id":"n_005","category":"classes","title_en":"Live class recording available","title_bn":"লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে","body_en":"Yesterday's English class recording is now available.","body_bn":"গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।","minutes_ago":2900,"is_read":true,"link":"https://school.example/recordings/english"},
-    {"id":"n_006","category":"exams","title_en":"Exam routine published","title_bn":"পরীক্ষার রুটিন প্রকাশিত","body_en":"The final exam routine is out. Check the date of every subject.","body_bn":"চূড়ান্ত পরীক্ষার রুটিন প্রকাশিত হয়েছে। প্রতিটি বিষয়ের তারিখ দেখে নিন।","minutes_ago":120,"is_read":false,"link":"https://school.example/exam-routine"},
-    {"id":"n_007","category":"classes","title_en":"New live class added","title_bn":"নতুন লাইভ ক্লাস যুক্ত হয়েছে","body_en":"A new live Physics class is scheduled for Thursday at 7 PM.","body_bn":"বৃহস্পতিবার সন্ধ্যা ৭টায় পদার্থবিজ্ঞানের নতুন লাইভ ক্লাস যুক্ত হয়েছে।","minutes_ago":1500,"is_read":false},
-    {"id":"n_008","category":"general","title_en":"Fee reminder","title_bn":"ফি অনুস্মারক","body_en":"Please pay this month's fee before the 10th to avoid a late charge.","body_bn":"দেরি ফি এড়াতে অনুগ্রহ করে এই মাসের ফি ১০ তারিখের আগে পরিশোধ করুন।","minutes_ago":7200,"is_read":true},
-    {"id":"n_009","category":"classes","title_en":"Assignment due soon","title_bn":"অ্যাসাইনমেন্ট জমার সময় ঘনিয়ে এসেছে","body_en":"Chemistry assignment 3 is due on Friday at 11:59 PM.","body_bn":"রসায়ন অ্যাসাইনমেন্ট ৩ শুক্রবার রাত ১১টা ৫৯ মিনিটের মধ্যে জমা দিতে হবে।","minutes_ago":3000,"is_read":false},
-    {"id":"n_010","category":"exams","title_en":"Result published","title_bn":"ফলাফল প্রকাশিত","body_en":"Model Test 1 results are now available in your profile.","body_bn":"মডেল টেস্ট ১-এর ফলাফল এখন আপনার প্রোফাইলে পাওয়া যাচ্ছে।","minutes_ago":9000,"is_read":true},
-    {"id":"n_011","category":"general","title_en":"Library hours extended","title_bn":"লাইব্রেরির সময় বাড়ানো হয়েছে","body_en":"The library will stay open until 8 PM during exam week.","body_bn":"পরীক্ষার সপ্তাহে লাইব্রেরি রাত ৮টা পর্যন্ত খোলা থাকবে।","minutes_ago":10000,"is_read":true},
-    {"id":"n_012","category":"classes","title_en":"Revision session","title_bn":"রিভিশন সেশন","body_en":"Join the weekend Biology revision session on Saturday at 10 AM.","body_bn":"শনিবার সকাল ১০টায় জীববিজ্ঞানের রিভিশন সেশনে যোগ দিন।","minutes_ago":11000,"is_read":true}
+    {
+      "id": "n_001",
+      "category": "exams",
+      "title_en": "HSC 2026 admission course is open",
+      "title_bn": "HSC ২০২৬ এডমিশন কোর্সে ভর্তি চলছে",
+      "body_en": "Prepare for the HSC 2026 exam with live classes, recorded lessons, masterbooks, weekly exams and 24/7 doubt support. Enrol in the admission course today.",
+      "body_bn": "লাইভ ক্লাস, রেকর্ডেড লেসন, মাস্টারবুক, সাপ্তাহিক পরীক্ষা এবং ২৪/৭ ডাউট সলভ সুবিধা নিয়ে HSC ২০২৬ পরীক্ষার প্রস্তুতি নিন। আজই এডমিশন কোর্সে ভর্তি হোন।",
+      "minutes_ago": 35,
+      "is_read": false,
+      "link": "https://10minuteschool.com/event/hsc-online-batch/"
+    },
+    {
+      "id": "n_002",
+      "category": "exams",
+      "title_en": "HSC 2027 & 2028 online batches",
+      "title_bn": "HSC ২০২৭ ও ২০২৮ অনলাইন ব্যাচ",
+      "body_en": "Science, commerce and humanities batches for HSC 2027 and 2028 are now open. Get 10 live classes a week, printed masterbooks, MCQ practice and recorded classes.",
+      "body_bn": "HSC ২০২৭ ও ২০২৮-এর বিজ্ঞান, ব্যবসায় শিক্ষা ও মানবিক ব্যাচে ভর্তি চলছে। সপ্তাহে ১০টি লাইভ ক্লাস, প্রিন্টেড মাস্টারবুক, MCQ প্র্যাকটিস ও রেকর্ডেড ক্লাস পাবেন।",
+      "minutes_ago": 90,
+      "is_read": false,
+      "link": "https://10minuteschool.com/product/hsc-27-science-group-online-batch/"
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "SSC 2027 final preparation course",
+      "title_bn": "SSC ২০২৭ শেষ মুহূর্তের প্রস্তুতি কোর্স",
+      "body_en": "Revision classes, model tests and final suggestions for SSC 2027 are ready. Join the final preparation course for science, business studies or humanities.",
+      "body_bn": "SSC ২০২৭-এর জন্য রিভিশন ক্লাস, মডেল টেস্ট ও ফাইনাল সাজেশন প্রস্তুত। বিজ্ঞান, ব্যবসায় শিক্ষা বা মানবিকের শেষ মুহূর্তের প্রস্তুতি কোর্সে যোগ দিন।",
+      "minutes_ago": 150,
+      "is_read": false,
+      "link": "https://10minuteschool.com/product/ssc-27-final-preparation-course-beim/"
+    },
+    {
+      "id": "n_004",
+      "category": "classes",
+      "title_en": "Class 6-8 online batch 2026",
+      "title_bn": "ক্লাস ৬-৮ অনলাইন ব্যাচ ২০২৬",
+      "body_en": "Build a strong academic foundation with the Class 6-8 online batch. Live classes, quizzes, model tests and doubt solving are all included.",
+      "body_bn": "ক্লাস ৬-৮ অনলাইন ব্যাচের সাথে একাডেমিক ভিত্তি মজবুত করুন। লাইভ ক্লাস, কুইজ, মডেল টেস্ট ও ডাউট সলভ—সবকিছু একসাথে।",
+      "minutes_ago": 260,
+      "is_read": false,
+      "link": "https://10minuteschool.com/product/class-6-online-batch-2026/"
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Book a free HSC class",
+      "title_bn": "ফ্রি HSC ক্লাস বুক করুন",
+      "body_en": "Try a free live HSC class with 10 Minute School's expert teachers before you decide. Seats are limited, so book yours now.",
+      "body_bn": "সিদ্ধান্ত নেওয়ার আগে টেন মিনিট স্কুলের অভিজ্ঞ শিক্ষকদের সাথে একটি ফ্রি লাইভ HSC ক্লাস করুন। আসন সীমিত, তাই এখনই বুক করুন।",
+      "minutes_ago": 420,
+      "is_read": true,
+      "link": "https://10minuteschool.com/event/hsc-online-batch/"
+    },
+    {
+      "id": "n_006",
+      "category": "general",
+      "title_en": "Free English class at the English Centre",
+      "title_bn": "ইংলিশ সেন্টারে ফ্রি ক্লাস করুন",
+      "body_en": "Experience 10 Minute School's offline English Centre with a free class. Centres are available in Uttara, Panthapath, Mirpur, Moghbazar and Mohammadpur.",
+      "body_bn": "ফ্রি ক্লাসের মাধ্যমে টেন মিনিট স্কুলের অফলাইন ইংলিশ সেন্টার ঘুরে দেখুন। উত্তরা, পান্থপথ, মিরপুর, মগবাজার ও মোহাম্মদপুরে আমাদের সেন্টার রয়েছে।",
+      "minutes_ago": 600,
+      "is_read": true,
+      "link": "https://10minuteschool.com/event/book-your-free-class-10ms-english-centre/"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "IELTS Course by Munzereen Shahid",
+      "title_bn": "মুনজেরিন শহীদের IELTS কোর্স",
+      "body_en": "Master IELTS Reading, Writing, Listening and Speaking with Munzereen Shahid. Live classes, mock tests and feedback are included.",
+      "body_bn": "মুনজেরিন শহীদের সাথে IELTS Reading, Writing, Listening ও Speaking আয়ত্ত করুন। লাইভ ক্লাস, মক টেস্ট এবং ফিডব্যাক অন্তর্ভুক্ত।",
+      "minutes_ago": 780,
+      "is_read": false,
+      "link": "https://10minuteschool.com/product/ielts-course/"
+    },
+    {
+      "id": "n_008",
+      "category": "classes",
+      "title_en": "Ghore Boshe Spoken English",
+      "title_bn": "ঘরে বসে Spoken English",
+      "body_en": "Speak English confidently from home with Munzereen Shahid's popular Spoken English course. Daily practice, live sessions and a supportive community.",
+      "body_bn": "মুনজেরিন শহীদের জনপ্রিয় স্পোকেন ইংলিশ কোর্সে ঘরে বসেই আত্মবিশ্বাসের সাথে ইংরেজি বলুন। প্রতিদিনের প্র্যাকটিস, লাইভ সেশন ও সহায়ক কমিউনিটি।",
+      "minutes_ago": 1050,
+      "is_read": true,
+      "link": "https://10minuteschool.com/product/ghore-boshe-spoken-english/"
+    },
+    {
+      "id": "n_009",
+      "category": "general",
+      "title_en": "SuperPrep: daily quizzes and model tests",
+      "title_bn": "SuperPrep: প্রতিদিনের কুইজ ও মডেল টেস্ট",
+      "body_en": "Practice with daily and weekly quizzes, an MCQ bank and full model tests. Find your weak topics and improve with SuperPrep.",
+      "body_bn": "প্রতিদিন ও সাপ্তাহিক কুইজ, MCQ ব্যাংক এবং ফুল মডেল টেস্ট দিয়ে প্র্যাকটিস করুন। SuperPrep-এর মাধ্যমে দুর্বল টপিক খুঁজে বের করে উন্নতি করুন।",
+      "minutes_ago": 1400,
+      "is_read": true,
+      "link": "https://10minuteschool.com/"
+    },
+    {
+      "id": "n_010",
+      "category": "general",
+      "title_en": "TenTen is your 24/7 learning partner",
+      "title_bn": "TenTen তোমার ২৪/৭ লার্নিং পার্টনার",
+      "body_en": "Stuck on a question? TenTen helps you solve difficult problems and prepare for exams any time of day, all week long.",
+      "body_bn": "প্রশ্নে আটকে গেছেন? TenTen দিনের যেকোনো সময়, সপ্তাহের সাতদিন কঠিন প্রশ্ন সমাধান ও পরীক্ষার প্রস্তুতিতে আপনার পাশে আছে।",
+      "minutes_ago": 1800,
+      "is_read": true,
+      "link": "https://10minuteschool.com/"
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "Download the 10 Minute School app",
+      "title_bn": "টেন মিনিট স্কুল অ্যাপ ডাউনলোড করুন",
+      "body_en": "Watch recorded classes offline, join live classes and practise unlimited quizzes from the app. Available on Google Play and the App Store.",
+      "body_bn": "অ্যাপ থেকে অফলাইনে রেকর্ডেড ক্লাস দেখুন, লাইভ ক্লাসে যোগ দিন এবং আনলিমিটেড কুইজ প্র্যাকটিস করুন। Google Play ও App Store-এ পাওয়া যাচ্ছে।",
+      "minutes_ago": 2300,
+      "is_read": true,
+      "link": "https://play.google.com/store/apps/details?id=com.a10minuteschool.tenminuteschool"
+    },
+    {
+      "id": "n_012",
+      "category": "general",
+      "title_en": "Books and stationery at the 10MS Store",
+      "title_bn": "১০এমএস স্টোরে বই ও স্টেশনারি",
+      "body_en": "Find masterbooks, note copies, stationery and more at the 10 Minute School Store. Order online and get them delivered to your door.",
+      "body_bn": "টেন মিনিট স্কুল স্টোরে মাস্টারবুক, নোট কপি, স্টেশনারি ও আরও অনেক কিছু পান। অনলাইনে অর্ডার করে ঘরে বসে ডেলিভারি নিন।",
+      "minutes_ago": 2900,
+      "is_read": true,
+      "link": "https://10minuteschool.com/store/all/"
+    },
+    {
+      "id": "n_013",
+      "category": "general",
+      "title_en": "Need help? Call 16910",
+      "title_bn": "সাহায্য দরকার? ১৬৯১০-এ কল করুন",
+      "body_en": "Our support team is available 24/7. Call 16910 from anywhere in Bangladesh, or email support@10minuteschool.com.",
+      "body_bn": "আমাদের সাপোর্ট টিম ২৪/৭ উপলব্ধ। বাংলাদেশের যেকোনো স্থান থেকে ১৬৯১০-এ কল করুন, অথবা support@10minuteschool.com-এ ইমেইল করুন।",
+      "minutes_ago": 3600,
+      "is_read": true,
+      "link": "https://10minuteschool.com/"
+    },
+    {
+      "id": "n_014",
+      "category": "exams",
+      "title_en": "Free notes, suggestions and downloads",
+      "title_bn": "ফ্রি নোট, সাজেশন ও ডাউনলোড",
+      "body_en": "Download free notes for HSC, SSC and Class 6-8. New suggestions and practice sheets are added regularly.",
+      "body_bn": "HSC, SSC ও ক্লাস ৬-৮-এর জন্য ফ্রি নোট ডাউনলোড করুন। নিয়মিত নতুন সাজেশন ও প্র্যাকটিস শিট যোগ হচ্ছে।",
+      "minutes_ago": 4300,
+      "is_read": true,
+      "link": "https://10minuteschool.com/resource"
+    },
+    {
+      "id": "n_015",
+      "category": "general",
+      "title_en": "Study abroad with 10 Minute School",
+      "title_bn": "টেন মিনিট স্কুলের সাথে বিদেশে পড়াশোনা",
+      "body_en": "Explore study-abroad guidance, university applications and scholarship support from 10 Minute School Study Abroad.",
+      "body_bn": "টেন মিনিট স্কুল স্টাডি অ্যাব্রোডের সাথে বিদেশে পড়াশোনার গাইডলাইন, বিশ্ববিদ্যালয়ে আবেদন ও স্কলারশিপ সহায়তা নিন।",
+      "minutes_ago": 5200,
+      "is_read": true,
+      "link": "https://study-abroad.10minuteschool.com/"
+    }
   ]
 }
